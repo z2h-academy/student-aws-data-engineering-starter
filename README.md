@@ -2,8 +2,9 @@
 
 **Español** | English
 
-This is your workspace to experiment with emulated AWS for data engineering:
-Mercado Andino.
+This is your workspace to experiment with AWS locally for data engineering.
+You start with a local Amazon S3 lab using Floci, without an AWS account, and
+from phase 4 you apply it to a small case: Mercado Andino.
 
 - **Working path:** `/workspaces/student-aws-data-engineering-starter`
 - **Reference content:** private. TUTOR reads it and guides you; you do not
@@ -39,9 +40,11 @@ AWS charges, and to understand what still needs validation in the cloud:
 ## How to start
 
 1. Open the project in TUTOR.
-2. Read the first theory section and the Mercado Andino case.
+2. Read the first theory section: AWS local, the emulator, and why the project
+   uses Floci instead of AWS Emulator.
 3. Follow the phases in order: local S3 fundamentals, environment, object
-   operations, raw, curated, report and comparison with AWS.
+   operations, raw, curated, report and comparison with AWS. The Mercado
+   Andino case starts in phase 4.
 
 ## Dataset
 
