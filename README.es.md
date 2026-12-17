@@ -60,8 +60,9 @@ opcional; la práctica guiada usa los fixtures mínimos.
 
 ## Después del Starter
 
-Este proyecto gratuito es un primer paso. La continuación de pago es el proyecto
-avanzado de Data Engineering y el roadmap de Data Engineering, donde empiezas
-desde una cuenta real de AWS con permisos y presupuesto definidos y trabajas con
-procesamiento incremental, recuperación de fallos, orquestación, observabilidad
-y despliegue real en AWS.
+Este proyecto gratuito es un primer paso. La continuación de pago está en
+preparación: el proyecto avanzado de Data Engineering y el roadmap de Data
+Engineering, donde empiezas desde una cuenta real de AWS con permisos y
+presupuesto definidos y trabajas con procesamiento incremental, recuperación
+de fallos, orquestación, observabilidad y despliegue real en AWS. La
+suscripción y los posibles cargos de infraestructura se facturan por separado.

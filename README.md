@@ -58,8 +58,8 @@ extension; the guided practice uses the minimal fixtures.
 
 ## After the Starter
 
-This free project is a first step. The paid continuation is the advanced Data
-Engineering project and the Data Engineering roadmap, where you start from a
-real AWS account with defined permissions and budget, then work with
-incremental processing, failure recovery, orchestration, observability and
-real AWS deployment.
+This free project is a first step. The paid continuation is in preparation:
+the advanced Data Engineering project and the Data Engineering roadmap. It will
+start from a real AWS account with defined permissions and budget, then work
+with incremental processing, failure recovery, orchestration, observability and
+real AWS deployment. Subscription and any infrastructure charges are separate.
